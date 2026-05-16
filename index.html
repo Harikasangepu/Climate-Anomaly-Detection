@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Climate Anomaly Detector</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h2>Climate Anomaly Detection</h2>
+
+    <select id="city">
+        <option>Hyderabad</option>
+        <option>Delhi</option>
+        <option>Bangalore</option>
+        <option>Mumbai</option>
+        <option>Jaipur</option>
+        <option>Kanpur</option>
+        <option>Nagpur</option>
+        <option>Pune</option>
+    </select>
+    
+
+
+    <button onclick="checkClimate()">Check Today’s Climate</button>
+    <button onclick="showGraph()">Show Graph</button>
+
+    <div id="result"></div>
+    <canvas id="chart"></canvas>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
